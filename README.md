@@ -1,3 +1,12 @@
+> [!WARNING]
+> **Archived snapshot — do not use.** This repository is kept strictly for historical reference. Use the official upstream repo instead: [cheat-engine/AITools](https://github.com/cheat-engine/AITools).
+
+> [!WARNING]
+> **Archived snapshot — do not use.** This repository is kept strictly for historical reference. Use the official upstream repo instead: [cheat-engine/AITools](https://github.com/cheat-engine/AITools).
+
+
+
+
 # Cheat Engine AITools
 
 AI-powered assistance and reverse engineering extension for [Cheat Engine](https://github.com/cheat-engine/cheat-engine).
